@@ -1,20 +1,61 @@
-# Forest Animal Slot
+# Forest Animal Party Slots 🦁🎰
 
-A forest-animal-themed slot machine project.
+A cheerful **4×4 forest-animal themed slot machine** that runs entirely in the browser — no build step, no server required.
+
+Pull the classic lever (or hit Spin / Space), watch the woodland creatures spin, and collect wins across **10 active paylines**. Unicorn is **WILD** and substitutes for any animal.
+
+**Live demo:** open [`index.html`](./index.html) or enable GitHub Pages.
+
+---
 
 ## Features
-- Woodland animal symbols and reel mechanics
-- [Add score/balance, bet sizing, sound effects, or animations]
+
+- **4×4 grid** with adjustable rows (3–4)
+- **10 paylines** (rows, columns & diagonals)
+- **WILD Unicorn** — substitutes any symbol
+- Cute custom SVG animals: Unicorn, Panda, Penguin, Dog, Cat, Rabbit, Pig, Chicken
+- Balance / Bet / Last Win dashboard
+- Bet sizes: 10 · 20 · 50 · 100 · MAX
+- Classic lever animation + big Spin button
+- Confetti celebration on wins
+- Bilingual UI (**English / 中文**) with one-click toggle
+- Background music & SFX toggles
+- Paytable + visual payline guide
+- Last-5-spins history
+- Free refill when balance hits zero
+- Fully responsive (mobile-first) + keyboard support (Spacebar)
+- Beautiful nature backdrop (sky, mountains, lake, trees) with drifting leaves
+
+---
 
 ## Tech Stack
-- **Language / Framework:** [e.g., TypeScript, React, Phaser, Godot, Python]
-- **Assets:** [Sprites / audio sources, or note if placeholders]
+
+| Layer        | Choice                                      |
+|--------------|---------------------------------------------|
+| Markup       | Single-file HTML5                           |
+| Styling      | Tailwind CSS (CDN) + custom CSS             |
+| Logic        | Vanilla JavaScript (no frameworks)          |
+| Assets       | Inline SVG animals + emoji accents          |
+| Fonts        | Fredoka + Noto Sans TC (Google Fonts)       |
+| Audio        | Web Audio / HTMLAudio (toggleable)          |
+
+Zero dependencies beyond the CDNs already included in `index.html`.
+
+---
 
 ## Getting Started
+
 ```bash
-# Clone the repository
-git clone [https://github.com/AratoLab/forest_animal_slot.git](https://github.com/AratoLab/forest_animal_slot.git)
+# Clone
+git clone https://github.com/AratoLab/forest_animal_slot.git
 cd forest_animal_slot
 
-# Install dependencies (update for your stack)
-# npm install / pip install -r requirements.txt
+# Open in any modern browser
+# macOS
+open index.html
+
+# Linux
+xdg-open index.html
+
+# Windows
+start index.html
